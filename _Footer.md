@@ -1,1 +1,1 @@
-Contact : www.scitech.rmutsv.ac.th
+Contact us : www.scitech.rmutsv.ac.th
